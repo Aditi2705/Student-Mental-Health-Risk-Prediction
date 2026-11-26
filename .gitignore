@@ -1,0 +1,12 @@
+# Virtual environment and Python caches
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local assessment history (personal data - never commit)
+*.db
+
+# Documents and local notes
+*.docx
+skill.md
